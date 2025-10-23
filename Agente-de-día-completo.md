@@ -2,9 +2,9 @@
 
 ¿Cansado de pasar horas buscando en guías y mapas? ¿Abrumado por las opciones y miedo a perderte lo mejor? Deja que nuestra inteligencia artificial trabaje para ti. El Agente de Día Completo es tu planificador personal experto que diseña un itinerario único y adaptado a ti, al instante.
 
-### Así de fácil es tener el día perfecto ### 
+## Así de fácil es tener el día perfecto
 
-Paso 1: Cuéntanos qué buscas
+### Paso 1: Cuéntanos qué buscas
 
 En un simple chat, nuestro agente te hará unas pocas preguntas para conocerte. No es un test, ¡es una conversación!
 
