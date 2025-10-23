@@ -1,4 +1,4 @@
-#Tu día en Granada, perfectamente planeado.# 
+# Tu día en Granada, perfectamente planeado.# 
 
 ¿Cansado de pasar horas buscando en guías y mapas? ¿Abrumado por las opciones y miedo a perderte lo mejor? Deja que nuestra inteligencia artificial trabaje para ti. El Agente de Día Completo es tu planificador personal experto que diseña un itinerario único y adaptado a ti, al instante.
 
