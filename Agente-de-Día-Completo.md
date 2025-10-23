@@ -44,7 +44,7 @@ En segundos, recibirás un plan de día completo y detallado en tu móvil. No so
 
 **☀️ MAÑANA: Historia y Maravillas**
 
- 09:30 h: Desayuno tradicional en [Café Fútbol]. Un sitio con encanto cerca de la catedra, lejos de las aglomeraciones, para tomar café con churros como un granadino. (Ver en mapa)
+ 09:30 h: Desayuno tradicional en [Nombre cafetería]. Un sitio con encanto cerca de la catedra, lejos de las aglomeraciones, para tomar café con churros como un granadino. (Ver en mapa)
  10:30 h: Visita a la Alhambra. ¡Tus entradas para el acceso a los Palacios Nazaríes a las 11:30 h ya están reservadas! El agente ha elegido esta franja para evitar las colas de la mediodía. (Acceder a entradas)
  13:30 h: Paseo tranquilo por el Generalife. El agente te sugiere la ruta menos transitada para disfrutar de los jardines con calma.
 
