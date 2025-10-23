@@ -1,0 +1,3 @@
+¡Estás en la wiki de Granada!
+
+Aquí podrás encontrar informacion sobre negocios y comercios de Granada que usan la inteligencia artificial para facilitar compras, toma de decisiones, concertar cita en el médico o en la peluquería, reservar un viaje o una cena...
