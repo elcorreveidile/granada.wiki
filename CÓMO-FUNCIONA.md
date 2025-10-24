@@ -23,8 +23,8 @@ Aquí tienes el proceso mágico, simplificado:
 
 ### **PASO 1: TÚ LE DAS UNA TAREA**
 
+<img align="center" width="80" height="80" alt="tarea" src="https://github.com/user-attachments/assets/a711924a-7e88-4cde-991d-2bfaba9183fb" />
 Le explicas a nuestro Agente lo que necesitas, con tus propias palabras. Ejemplo: "Organízame un sábado por la tarde. Quiero ver arte, pero sin multitudes, y tomar algo después en una terraza con vistas."
-<img align="right" width="80" height="80" alt="tarea" src="https://github.com/user-attachments/assets/a711924a-7e88-4cde-991d-2bfaba9183fb" />
 
 
 ### **PASO 2: EL AGENTE BUSCA Y ACTÚA**
