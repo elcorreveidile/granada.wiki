@@ -15,25 +15,26 @@ Un Agente de IA es como un asistente personal digital especializado. A diferenci
 - **Te da una solución**: No te da opciones, te entrega un plan completo y cerrado.
 
 ## ¿Cómo funciona en 3 sencillos pasos?
-
+<img align="right" width="150" height="150" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
 
 
 Aquí tienes el proceso mágico, simplificado:
-<img align="right" width="150" height="150" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
 
 
 
 ### **PASO 1: TÚ LE DAS UNA TAREA**
+<img width="80" height="80" alt="Gemini_Generated_Image_bwe37lbwe37lbwe3" src="https://github.com/user-attachments/assets/7611e3ce-a8fe-4d9b-ba2d-2726d4414a05" />
 
-<img align="center" class="imagen-flotante" width="80" height="80" alt="tarea" src="https://github.com/user-attachments/assets/a711924a-7e88-4cde-991d-2bfaba9183fb" /> &nbsp;
+ &nbsp;
 Le explicas a nuestro Agente lo que necesitas, con tus propias palabras. Ejemplo: "Organízame un sábado por la tarde. Quiero ver arte, pero sin multitudes, y tomar algo después en una terraza con vistas."
 
 
 
 ### **PASO 2: EL AGENTE BUSCA Y ACTÚA**
+<img width="80" height="80" alt="Busca" src="https://github.com/user-attachments/assets/0fc68d11-6e6d-4863-8d3b-fb6f1bfc3be6" />
 
 El Agente de IA analiza tu petición, cruza datos de cientos de negocios (horarios, disponibilidad, opiniones, previsión de afluencia) y encuentra la combinación perfecta para ti.
-<img width="80" height="80" align="left" alt="busca" src="https://github.com/user-attachments/assets/793463a6-d5fa-40b2-8208-3b8215268d6a" />
+
 
 
 
