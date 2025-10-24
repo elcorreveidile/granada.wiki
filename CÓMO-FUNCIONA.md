@@ -29,3 +29,17 @@ El Agente de IA analiza tu petición, cruza datos de cientos de negocios (horari
 ### **PASO 3: TÚ RECIBES UN PLAN PERFECTO**
 
 Recibes un itinerario detallado y listo para usar. Las reservas están hechas, las rutas están calculadas y solo tienes que preocuparte de disfrutar. Ejemplo: "Entradas para el Museo Fine Arts a las 17:00h (la hora menos concurrida). Seguido de un drink en la terraza del Hotel XYZ, a 5 minutos andando."
+
+## Un ejemplo real: El plan de Ana
+
+**Lo que Ana quiere**: "Necesito una cita para el peluquero para el viernes por la mañana, cerca de mi trabajo, y que me hagan un tratamiento de hidratación."
+
+**Lo que el Agente de IA hace:**
+
+1. Identifica peluquerías cerca de la ubicación de Ana.
+1. Filtra las que ofrecen tratamientos de hidratación.
+1. Consulta sus agendas online en tiempo real.
+1. Encuentra una cita libre el viernes a las 10:30 h en "Peluquería Style".
+1. Le propone la cita a Ana y, con su confirmación, la reserva automáticamente.
+ 
+Resultado: Ana ha conseguido lo que quería en 30 segundos, sin llamar a ningún sitio y sin navegar por múltiples webs.
