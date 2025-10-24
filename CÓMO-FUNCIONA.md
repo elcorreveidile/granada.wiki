@@ -19,5 +19,6 @@ Un Agente de IA es como un asistente personal digital especializado. A diferenci
 Aquí tienes el proceso mágico, simplificado:
 
 **PASO 1: TÚ LE DAS UNA TAREA**
+
 Le explicas a nuestro Agente lo que necesitas, con tus propias palabras. Ejemplo: "Organízame un sábado por la tarde. Quiero ver arte, pero sin multitudes, y tomar algo después en una terraza con vistas."
 **PASO 2: EL AGENTE BUSCA Y ACTÚA**
