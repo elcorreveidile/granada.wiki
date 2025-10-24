@@ -19,7 +19,7 @@ Un Agente de IA es como un asistente personal digital especializado. A diferenci
 
 
 Aquí tienes el proceso mágico, simplificado:
-<img align="left" width="150" height="150" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
+<img align="right" width="150" height="150" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
 
 
 
@@ -34,6 +34,8 @@ Le explicas a nuestro Agente lo que necesitas, con tus propias palabras. Ejemplo
 
 El Agente de IA analiza tu petición, cruza datos de cientos de negocios (horarios, disponibilidad, opiniones, previsión de afluencia) y encuentra la combinación perfecta para ti.
 <img width="80" height="80" align="left" alt="busca" src="https://github.com/user-attachments/assets/793463a6-d5fa-40b2-8208-3b8215268d6a" />
+
+
 
 ### **PASO 3: TÚ RECIBES UN PLAN PERFECTO**
 <img width="80" height="80" alt="calendario" src="https://github.com/user-attachments/assets/efb4ef3f-89b5-4265-9ddd-b8ac434c3a36" />
