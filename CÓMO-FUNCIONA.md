@@ -19,7 +19,7 @@ Un Agente de IA es como un asistente personal digital especializado. A diferenci
 
 
 Aquí tienes el proceso mágico, simplificado:
-<img align="left" width="150" height="300" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
+<img align="left" width="150" height="150" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
 
 
 
