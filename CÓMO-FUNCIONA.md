@@ -14,8 +14,9 @@ Un Agente de IA es como un asistente personal digital especializado. A diferenci
 - **Actúa por ti**: Busca, compara, filtra y realiza acciones como reservar una mesa o comprar entradas.
 - **Te da una solución**: No te da opciones, te entrega un plan completo y cerrado.
 
+
 ## ¿Cómo funciona en 3 sencillos pasos?
-<img align="right" width="150" height="150" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
+
 
 
 Aquí tienes el proceso mágico, simplificado:
