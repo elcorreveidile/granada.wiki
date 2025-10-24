@@ -18,8 +18,14 @@ Un Agente de IA es como un asistente personal digital especializado. A diferenci
 
 Aquí tienes el proceso mágico, simplificado:
 
-**PASO 1: TÚ LE DAS UNA TAREA**
+### **PASO 1: TÚ LE DAS UNA TAREA**
 
 Le explicas a nuestro Agente lo que necesitas, con tus propias palabras. Ejemplo: "Organízame un sábado por la tarde. Quiero ver arte, pero sin multitudes, y tomar algo después en una terraza con vistas."
 
-**PASO 2: EL AGENTE BUSCA Y ACTÚA**
+### **PASO 2: EL AGENTE BUSCA Y ACTÚA**
+
+El Agente de IA analiza tu petición, cruza datos de cientos de negocios (horarios, disponibilidad, opiniones, previsión de afluencia) y encuentra la combinación perfecta para ti.
+
+### **PASO 3: TÚ RECIBES UN PLAN PERFECTO**
+
+Recibes un itinerario detallado y listo para usar. Las reservas están hechas, las rutas están calculadas y solo tienes que preocuparte de disfrutar. Ejemplo: "Entradas para el Museo Fine Arts a las 17:00h (la hora menos concurrida). Seguido de un drink en la terraza del Hotel XYZ, a 5 minutos andando."
