@@ -57,3 +57,21 @@ Recibes un itinerario detallado y listo para usar. Las reservas están hechas, l
 1. Le propone la cita a Ana y, con su confirmación, la reserva automáticamente.
  
 **Resultado**: Ana ha conseguido lo que quería en 30 segundos, sin llamar a ningún sitio y sin navegar por múltiples webs.
+
+### En resumen: ¿Por qué es mejor?
+
+* EL MÉTODO TRADICIONAL
+
+- Múltiples búsquedas y pestañas abiertas.
+- Tú comparas opciones y haces las llamadas.
+- Riesgo de que no haya disponibilidad.
+- Pérdida de tiempo y esfuerzo.
+
+* CON UN AGENTE DE IA
+
+- Una única conversación.
+- El Agente compara y actúa por ti.
+- Encuentra la mejor opción disponible al momento.
+- Ahorro de tiempo y resultados personalizados.
+
+Es la forma más fácil e inteligente de planificar tu vida en Granada.
