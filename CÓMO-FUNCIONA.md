@@ -17,14 +17,14 @@ Un Agente de IA es como un asistente personal digital especializado. A diferenci
 ## ¿Cómo funciona en 3 sencillos pasos?
 
 Aquí tienes el proceso mágico, simplificado:
-<img align="left" width="512" height="512" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
+<img align="left" width="300" height="300" alt="icono_agente_ia" src="https://github.com/user-attachments/assets/bb44b5e9-f1f9-48ec-9680-27317ddfd1b7" />
 
 
 
 ### **PASO 1: TÚ LE DAS UNA TAREA**
 
 Le explicas a nuestro Agente lo que necesitas, con tus propias palabras. Ejemplo: "Organízame un sábado por la tarde. Quiero ver arte, pero sin multitudes, y tomar algo después en una terraza con vistas."
-<img align="right" width="300" height="300" alt="tarea" src="https://github.com/user-attachments/assets/a711924a-7e88-4cde-991d-2bfaba9183fb" />
+<img align="right" width="80" height="80" alt="tarea" src="https://github.com/user-attachments/assets/a711924a-7e88-4cde-991d-2bfaba9183fb" />
 
 
 ### **PASO 2: EL AGENTE BUSCA Y ACTÚA**
