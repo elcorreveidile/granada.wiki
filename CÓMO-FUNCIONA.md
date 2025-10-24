@@ -32,8 +32,10 @@ Le explicas a nuestro Agente lo que necesitas, con tus propias palabras. Ejemplo
 ### **PASO 2: EL AGENTE BUSCA Y ACTÚA**
 
 El Agente de IA analiza tu petición, cruza datos de cientos de negocios (horarios, disponibilidad, opiniones, previsión de afluencia) y encuentra la combinación perfecta para ti.
+<img width="80" height="80" alt="busca" src="https://github.com/user-attachments/assets/793463a6-d5fa-40b2-8208-3b8215268d6a" />
 
 ### **PASO 3: TÚ RECIBES UN PLAN PERFECTO**
+<img width="80" height="80" alt="calendario" src="https://github.com/user-attachments/assets/efb4ef3f-89b5-4265-9ddd-b8ac434c3a36" />
 
 Recibes un itinerario detallado y listo para usar. Las reservas están hechas, las rutas están calculadas y solo tienes que preocuparte de disfrutar. Ejemplo: "Entradas para el Museo Fine Arts a las 17:00h (la hora menos concurrida). Seguido de un drink en la terraza del Hotel XYZ, a 5 minutos andando."
 
