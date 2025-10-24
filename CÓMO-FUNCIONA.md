@@ -42,4 +42,4 @@ Recibes un itinerario detallado y listo para usar. Las reservas están hechas, l
 1. Encuentra una cita libre el viernes a las 10:30 h en "Peluquería Style".
 1. Le propone la cita a Ana y, con su confirmación, la reserva automáticamente.
  
-Resultado: Ana ha conseguido lo que quería en 30 segundos, sin llamar a ningún sitio y sin navegar por múltiples webs.
+**Resultado**: Ana ha conseguido lo que quería en 30 segundos, sin llamar a ningún sitio y sin navegar por múltiples webs.
