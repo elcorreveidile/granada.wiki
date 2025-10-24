@@ -1,4 +1,4 @@
-# ¡Estás en la wiki de el Correveidile de Granada!
+# ¡Estás en la wiki del Correveidile de Granada!
 
 ## Tu día en Granada, planificado con Inteligencia Artificial
 
